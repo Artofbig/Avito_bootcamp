@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+artifacts/
+*.parquet
+*.bin
+*.cbm
+!models/cb_200/*.cbm
+*.cbsnapshot
+*.zip
+answer.csv
+preview*.csv
+.env*

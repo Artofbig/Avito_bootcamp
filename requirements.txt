@@ -1,0 +1,6 @@
+catboost==1.2.10
+numpy
+polars
+pyarrow
+scipy
+psutil
