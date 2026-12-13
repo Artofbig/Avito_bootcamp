@@ -1,0 +1,38 @@
+[
+  {
+    "day": 4,
+    "features": 93,
+    "queries": 7074,
+    "rows": 2121254,
+    "positives": 7809,
+    "groups_with_hit": 5319,
+    "constant": [],
+    "recall100": 0.5587862653270602,
+    "recall200": 0.6471291179283888,
+    "recall300": 0.6931763213065576
+  },
+  {
+    "day": 3,
+    "features": 93,
+    "queries": 7274,
+    "rows": 2180344,
+    "positives": 7686,
+    "groups_with_hit": 5429,
+    "constant": [],
+    "recall100": 0.561915379311164,
+    "recall200": 0.6444815998822546,
+    "recall300": 0.6880358471791195
+  },
+  {
+    "day": 2,
+    "features": 93,
+    "queries": 7337,
+    "rows": 2200244,
+    "positives": 7535,
+    "groups_with_hit": 5442,
+    "constant": [],
+    "recall100": 0.5591504430513562,
+    "recall200": 0.641594348938487,
+    "recall300": 0.6852007137961327
+  }
+]

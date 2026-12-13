@@ -1,3 +1,5 @@
+"""Run the same inference cells locally and on Kaggle without a Jupyter dependency."""
+
 import argparse
 import json
 import os
@@ -25,6 +27,7 @@ def main():
         RECSYS_PREVIEW="1" if args.preview else "0",
     )
     cells = json.loads(notebook.read_text(encoding="utf-8"))["cells"]
+    # Общий словарь сохраняет переменные между ячейками, как в Jupyter.
     scope = {"__name__": "__main__"}
     for index, cell in enumerate(cells, start=1):
         if cell["cell_type"] == "code":

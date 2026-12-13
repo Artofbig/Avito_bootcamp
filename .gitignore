@@ -10,3 +10,9 @@ artifacts/
 answer.csv
 preview*.csv
 .env*
+
+/data/
+/output/
+.venv/
+.ruff_cache/
+catboost_info/

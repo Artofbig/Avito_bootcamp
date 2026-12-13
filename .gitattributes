@@ -1,0 +1,3 @@
+*.cbm binary
+models/cb_200/features.json -text
+*.ipynb text eol=lf
